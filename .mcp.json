@@ -6,7 +6,8 @@
       "args": [
         "@playwright/mcp@latest",
         "--browser", "chromium",
-        "--executable-path", "/opt/pw-browsers/chromium-1194/chrome-linux/chrome"
+        "--executable-path", "/opt/pw-browsers/chromium-1194/chrome-linux/chrome",
+        "--ignore-https-errors"
       ],
       "env": {
         "PLAYWRIGHT_BROWSERS_PATH": "/opt/pw-browsers"
